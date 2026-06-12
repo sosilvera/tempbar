@@ -75,3 +75,6 @@ Barman:
 - Modificar noche (/tempbar/modificar_noche) -> [DONE]
 - Maestro de tragos (/tembar/master_tragos) -> [DONE]
 - ABM Ingredientes (/tempbar/master_ingredientes) -> [DONE]
+
+
+PRUEBA PARA CLASE
